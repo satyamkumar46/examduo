@@ -39,6 +39,7 @@ yarn-error.*
 example
 
 .claude/
+CLAUDE.md
 
 # generated native folders
 /ios
