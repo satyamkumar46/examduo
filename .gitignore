@@ -37,7 +37,7 @@ yarn-error.*
 *.tsbuildinfo
 
 example
-.claude
+./claude
 
 # generated native folders
 /ios
